@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 1</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="portal-container">
+        <header>
+            <h1>Actividad 1 - Clima de temperatura</h1>
+        </header>
+
+        <section class="practicas">
+            <div class="practica">
+                <p>Ingresa una temperatura en grados Celsius</p>
+
+                <input type="number" id="temp" placeholder="Ej: 20" 
+                    style="padding: 10px; width: 100%; border-radius: 5px;">
+
+                <button class="ver-proyecto" onclick="calcular()">Calcular</button>
+
+                <p id="resultado" style="color:black; margin-top: 15px;"></p>
+            </div>
+        </section>
+    </div>
+
+    <!-- Archivo JS -->
+    <script src="actividades/actividad1.js"></script>
+</body>
+</html>

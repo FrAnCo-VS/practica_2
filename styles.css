@@ -1,0 +1,206 @@
+/* ===== 1. RESET Y FONDO GENERAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #1d1f21;
+    color: white;
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.portal-container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #23272a;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* ===== HEADER ===== */
+header {
+    background-color: #0d1b2a;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 8px 8px 0 0;
+}
+
+.perfil {
+    display: flex;
+    align-items: center;
+}
+
+.profile-pic {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 20px;
+    border: 3px solid #ffffff;
+}
+
+header h1 {
+    font-size: 1.8em;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline;
+    margin-left: 15px;
+}
+
+nav ul li a {
+    color: #d6d6d6;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffffff;
+    background-color: rgba(0, 191, 255, 0.15);
+}
+
+/* ===== PRACTICAS GRID ===== */
+.practicas {
+    margin-bottom: 40px;
+    padding: 10px 0;
+}
+
+.practicas h2 {
+    color: #ffffff;
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+
+.practicas-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Tarjetas */
+.practica {
+    background-color: #c2c2c2;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #0023e9;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.practica:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 191, 255, 0.4);
+}
+
+.practica span {
+    font-size: 1em;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 2px;
+    color: #000;
+}
+
+.practica p {
+    color: #111;
+    font-size: 0.9em;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+/* Enlace de tarjetas */
+.enlace-practica {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+/* ===== BARRAS DE PROGRESO ===== */
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background-color: #5a5353;
+    border-radius: 5px;
+    margin: 10px 0;
+}
+
+.progress {
+    height: 100%;
+    border-radius: 5px;
+}
+
+/* Colores */
+.progress-1 { background-color: #5cb85c; width: 100%; }
+.progress-2 { background-color: #0023e9; width: 60%; }
+.progress-3 { background-color: #0023e9; width: 0%; }
+.progress-4 { background-color: #0023e9; width: 0%; }
+.progress-5 { background-color: #0023e9; width: 0%; }
+.progress-6 { background-color: #0023e9; width: 0%; }
+
+.practica small {
+    display: block;
+    font-size: 0.8em;
+    font-weight: bold;
+    color: #000;
+    margin-top: 5px;
+}
+
+/* ===== BOTONES ===== */
+.ver-proyecto {
+    padding: 10px 20px;
+    background-color: #000;
+    border: none;
+    color: #fff;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.ver-proyecto:hover {
+    background-color: #0023e9;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    margin-top: 40px;
+    padding: 20px 0;
+    border-top: 1px solid #000;
+    text-align: center;
+}
+
+.footer-contenido {
+    font-size: 0.9em;
+    color: #ffffff;
+}
+
+.footer-contenido span {
+    margin: 0 8px;
+}
+
+.footer-contenido a {
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.derechos {
+    font-size: 0.8em;
+    margin-top: 10px;
+    color: #ffffff;
+}
