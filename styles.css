@@ -146,11 +146,11 @@ nav ul li a:hover {
 
 /* Colores */
 .progress-1 { background-color: #5cb85c; width: 100%; }
-.progress-2 { background-color: #0023e9; width: 60%; }
-.progress-3 { background-color: #0023e9; width: 0%; }
-.progress-4 { background-color: #0023e9; width: 0%; }
-.progress-5 { background-color: #0023e9; width: 0%; }
-.progress-6 { background-color: #0023e9; width: 0%; }
+.progress-2 { background-color: #5cb85c; width: 100%; }
+.progress-3 { background-color: #5cb85c; width: 100%; }
+.progress-4 { background-color: #5cb85c; width: 100%; }
+.progress-5 { background-color: #5cb85c; width: 100%; }
+.progress-6 { background-color: #5cb85c; width: 100%; }
 
 .practica small {
     display: block;
